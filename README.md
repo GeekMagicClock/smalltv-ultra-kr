@@ -10,3 +10,5 @@ Important: Before upgrading, make sure the model is GeekMagic-Ultra-KR. Using ot
 zip 압축 파일을 다운로드한 후 압축을 해제하고, Web 콘솔의 펌웨어 업그레이드 옵션에서 업로드하세요.
 업그레이드 전에 반드시 모델이 GeekMagic-Ultra-KR 인지 확인해야 합니다.
 다른 모델을 사용하면 화면이 표시되지 않거나 정상적으로 작동하지 않을 수 있습니다!
+
+# Model: GeekMagic-Ultra-KR
