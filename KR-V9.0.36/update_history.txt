@@ -1,0 +1,4 @@
+V9.0.36 20251015
+
+1) Fix gif upload fail under weather option.
+2) Fix date display
